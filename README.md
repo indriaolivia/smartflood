@@ -1,6 +1,6 @@
 # smartflood
 
-A new Flutter project.
+Nama: Indria Olivia Br Sembiring
 
 ## Getting Started
 
